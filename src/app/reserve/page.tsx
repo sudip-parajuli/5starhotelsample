@@ -167,6 +167,8 @@ function ReservationForm() {
                     required
                     value={formData.checkIn}
                     onChange={(e) => setFormData({ ...formData, checkIn: e.target.value })}
+                    onClick={(e) => { try { e.currentTarget.showPicker(); } catch {} }}
+                    onFocus={(e) => { try { e.currentTarget.showPicker(); } catch {} }}
                     className="w-full bg-luxury-black/50 border border-luxury-gold/10 focus:border-luxury-gold pl-10 pr-4 py-3 text-xs text-luxury-ivory font-sans focus:outline-none transition-colors cursor-pointer"
                   />
                 </div>
@@ -182,6 +184,8 @@ function ReservationForm() {
                     required
                     value={formData.checkOut}
                     onChange={(e) => setFormData({ ...formData, checkOut: e.target.value })}
+                    onClick={(e) => { try { e.currentTarget.showPicker(); } catch {} }}
+                    onFocus={(e) => { try { e.currentTarget.showPicker(); } catch {} }}
                     className="w-full bg-luxury-black/50 border border-luxury-gold/10 focus:border-luxury-gold pl-10 pr-4 py-3 text-xs text-luxury-ivory font-sans focus:outline-none transition-colors cursor-pointer"
                   />
                 </div>
